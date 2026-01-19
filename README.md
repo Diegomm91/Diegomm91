@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hola, soy Diego Martín 👋
 
-<!--
-**Diegomm91/Diegomm91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Fullstack enfocado en soluciones robustas con **.NET** y **React**, con experiencia integrando análisis de datos y sistemas empresariales.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologías y Herramientas
+- **Lenguajes:** C#, VB.NET, JavaScript (ES6+), Python, SQL, COBOL.
+- **Frontend:** React.js, HTML5, CSS3.
+- **Backend:** .NET Web API, Entity Framework.
+- **Bases de Datos:** SQL Server, MySQL.
+- **Herramientas:** Git, GitHub, Visual Studio, VS Code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Proyectos Destacados
+
+### [Sistema Integral de Inventario](https://github.com/Diegomm91/inventario-ventas)
+*Desarrollo Fullstack que integra .NET/React para la gestión y análisis de datos con Python.*
+
+### [Sistema de Gestión Veterinaria](https://github.com/Diegomm91/Sistema-Gestion-Veterinaria)
+*Aplicación de escritorio en .NET para la administración de pacientes y turnos médicos.*
+
+---
+
+## 📈 Estadísticas de GitHub
+![Estadísticas de Diegomm91](https://github-readme-stats.vercel.app/api?username=Diegomm91&show_icons=true&theme=tokyonight)
+
+## 📬 Contacto
+- **LinkedIn:** linkedin.com/in/diego-martin-562876275
+- **Email:** diegomm8991@gmail.com
